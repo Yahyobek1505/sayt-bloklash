@@ -95,6 +95,10 @@ $(printf '%s\n' $EXT_ALLOW | xml_array "" "")
 			<integer>1</integer>
 			<key>HubsSidebarEnabled</key>
 			<false/>
+			<key>AllowGamesMenu</key>
+			<false/>
+			<key>AllowSurfGame</key>
+			<false/>
 		</dict>
 EOF
 }
