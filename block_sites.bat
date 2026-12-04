@@ -90,6 +90,8 @@ for %%B in ("Google\Chrome" "Microsoft\Edge" "YandexBrowser") do (
 rem --- Brauzer va Windows ichidagi AI yordamchilar ---
 rem Chrome: Gemini - 1 = o'chirilgan
 reg add "HKLM\SOFTWARE\Policies\Google\Chrome" /v GeminiSettings /t REG_DWORD /d 1 /f >nul
+rem Chrome: internet yo'qdagi dinozavr o'yini
+reg add "HKLM\SOFTWARE\Policies\Google\Chrome" /v AllowDinosaurEasterEgg /t REG_DWORD /d 0 /f >nul
 rem Edge: yon panel va undagi Copilot
 reg add "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v HubsSidebarEnabled /t REG_DWORD /d 0 /f >nul
 rem Edge: o'yinlar menyusi - MSN o'yinlari - va ichki Surf o'yini

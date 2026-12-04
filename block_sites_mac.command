@@ -99,6 +99,8 @@ $(printf '%s\n' $EXT_ALLOW | xml_array "" "")
 			<false/>
 			<key>AllowSurfGame</key>
 			<false/>
+			<key>AllowDinosaurEasterEgg</key>
+			<false/>
 		</dict>
 EOF
 }

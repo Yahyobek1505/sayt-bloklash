@@ -24,6 +24,7 @@ for %%B in ("Google\Chrome" "Microsoft\Edge" "YandexBrowser") do (
     reg delete "HKLM\SOFTWARE\Policies\%%~B" /v DownloadRestrictions /f >nul 2>&1
 )
 reg delete "HKLM\SOFTWARE\Policies\Google\Chrome" /v GeminiSettings /f >nul 2>&1
+reg delete "HKLM\SOFTWARE\Policies\Google\Chrome" /v AllowDinosaurEasterEgg /f >nul 2>&1
 reg delete "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v HubsSidebarEnabled /f >nul 2>&1
 reg delete "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v AllowGamesMenu /f >nul 2>&1
 reg delete "HKLM\SOFTWARE\Policies\Microsoft\Edge" /v AllowSurfGame /f >nul 2>&1

@@ -927,6 +927,22 @@ wafflegame.net
 squabble.me
 sumplete.com
 
+# --- Kazual o'yinlar, jigsaw, Chrome dinozavri nusxalari, Google doodle o'yinlari ---
+gamehouse.com
+iwin.com
+zynga.com
+sudoku.com
+easybrain.com
+solitairebliss.com
+jigsawexplorer.com
+im-a-puzzle.com
+chromedino.com
+dinogame.gg
+trex-runner.com
+elgoog.im
+google.com/doodles
+doodles.google
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
