@@ -943,6 +943,14 @@ elgoog.im
 google.com/doodles
 doodles.google
 
+# --- Google o'yinlari ---
+# Qidiruvdagi Snake, Minesweeper, Tic-Tac-Toe va doodle o'yinlari shu manzillardan ochiladi.
+# Google qidiruvning o'zi ochiq qoladi.
+google.com/fbx
+google.com/logos
+gamesnacks.com
+experiments.withgoogle.com
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
