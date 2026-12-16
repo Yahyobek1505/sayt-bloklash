@@ -948,7 +948,6 @@ doodles.google
 # Google qidiruvning o'zi ochiq qoladi.
 google.com/fbx
 google.com/logos
-gamesnacks.com
 experiments.withgoogle.com
 
 # --- Subdomenlar ---
