@@ -1074,6 +1074,17 @@ desktophut.com
 mylivewallpapers.com
 wallpaperwaifu.com
 
+
+# --- Brauzer o'yin saytlari va poyga o'yinlari (4) ---
+fastplaygames.com
+ogame.org
+ikariam.org
+madalinstuntcars.com
+html5games.com
+famobi.com
+drifthunters.io
+driftboss.io
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
