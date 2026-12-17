@@ -990,6 +990,46 @@ bandainamcoent.com
 sega.com
 sonicthehedgehog.com
 
+
+# --- Mobil o'yin nashriyotlari va mashhur o'yinlar (3) ---
+scopely.com
+playmonopolygo.com
+playtika.com
+netmarble.com
+neteasegames.com
+metacore.games
+mergemansion.com
+royalmatch.com
+peak.com
+toyblast.com
+coinmaster.com
+nexon.com
+ncsoft.com
+com2us.com
+smilegate.com
+efootball.konami.net
+easportsfc.com
+fcmobile.com
+ludoking.com
+gametion.com
+yodo1.com
+crossyroad.com
+hipsterwhale.com
+pokemongolive.com
+nianticlabs.com
+niantic.com
+brawlhalla.com
+hearthstone.com
+squadbusters.com
+lilith.com
+afkarena.com
+igg.com
+funplus.com
+century-games.com
+whiteoutsurvival.com
+riseofkingdoms.com
+evonygame.com
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
