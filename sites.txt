@@ -964,6 +964,32 @@ gameloft.com
 voodoo.io
 moonactive.com
 
+
+# --- Mobil jang va boshqa o'yinlar rasmiy saytlari (2) ---
+kabam.com
+playcontestofchampions.com
+mortalkombat.com
+netherrealm.com
+garena.sg
+moonton.com
+axlebolt.com
+mihoyo.com
+zeptolab.com
+cuttherope.net
+talkingtomandfriends.com
+ketchapp.com
+saygames.by
+azurgames.com
+playgendary.com
+lilithgames.com
+rollic.gs
+habby.com
+dreamgames.com
+tekken.com
+bandainamcoent.com
+sega.com
+sonicthehedgehog.com
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
