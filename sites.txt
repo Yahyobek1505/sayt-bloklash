@@ -1060,6 +1060,20 @@ sites.google.com/view/azgamess
 sites.google.com/view/1gamess
 sites.google.com/view/drifthuntersunblocked76
 
+
+# --- Traffic Road nusxalari va jonli fon rasmi (live wallpaper) saytlari ---
+trafficroad.io
+taproad.io
+livellywalpaper.net
+livelywallpaper.net
+rocksdanister.com
+wallpaperengine.io
+moewalls.com
+motionbgs.com
+desktophut.com
+mylivewallpapers.com
+wallpaperwaifu.com
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
