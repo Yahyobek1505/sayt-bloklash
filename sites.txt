@@ -1030,6 +1030,12 @@ whiteoutsurvival.com
 riseofkingdoms.com
 evonygame.com
 
+
+# --- Luma ---
+luma.com
+luma.ai
+lu.ma
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
