@@ -950,6 +950,20 @@ google.com/fbx
 google.com/logos
 experiments.withgoogle.com
 
+# --- Mobil o'yinlar rasmiy saytlari (Shadow Fight va boshqalar) ---
+shadowfight2.com
+shadowfight3.com
+shadowfightarena.com
+nekki.com
+banzai.games
+sybo.com
+kiloo.com
+imangistudios.com
+fingersoft.com
+gameloft.com
+voodoo.io
+moonactive.com
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
