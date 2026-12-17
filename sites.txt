@@ -1041,6 +1041,25 @@ lu.ma
 trafficroad.net
 trafficroad-net.pages.dev
 
+
+# --- Traffic Road / Escape Road kabi poyga o'yinlari nusxalari ---
+say.games
+taproad-static.pages.dev
+electrondashgame-org.pages.dev
+unblocked1games.github.io
+unblockedgamesgg.github.io
+escaperoadx.github.io
+driftkinggame.github.io
+tap-road.github.io
+slow-roads-io.github.io
+curverush-game.github.io
+motox3m-free.github.io
+roller-baller.github.io
+soflowheelielife.github.io
+sites.google.com/view/azgamess
+sites.google.com/view/1gamess
+sites.google.com/view/drifthuntersunblocked76
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
