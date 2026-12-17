@@ -1036,6 +1036,11 @@ luma.com
 luma.ai
 lu.ma
 
+
+# --- Traffic Road ---
+trafficroad.net
+trafficroad-net.pages.dev
+
 # --- Subdomenlar ---
 # Brauzerda ota domen orqali allaqachon bloklangan.
 # hosts fayli subdomenlarni o'zi bloklamaydi, shuning uchun alohida yozildi.
